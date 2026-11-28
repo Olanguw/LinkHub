@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #1e3a8a 0%, transparent 45%),
+        linear-gradient(135deg, #070b18, #111b35);
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.container {
+    width: 100%;
+    max-width: 440px;
+    padding: 32px 25px;
+    text-align: center;
+    background: rgba(20, 32, 58, 0.88);
+    border: 1px solid rgba(120, 160, 255, 0.16);
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.avatar {
+    width: 85px;
+    height: 85px;
+    background: linear-gradient(135deg, #2563eb, #60a5fa);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    margin: 0 auto 22px;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.35);
+}
+
+h1 {
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 19px;
+    margin: 25px 0 15px;
+}
+
+.bio {
+    color: #aab4cc;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #33466d;
+    background: #111c33;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+input::placeholder {
+    color: #8290aa;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+#message {
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+footer {
+    margin-top: 30px;
+    color: #77839e;
+    font-size: 13px;
+}
+
+.link-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    margin: 12px 0;
+    background: #172554;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    color: white;
+    text-decoration: none;
+}
+
+.link-card-image {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.link-card-title {
+    font-weight: bold;
+}

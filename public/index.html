@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LinkHub - Your Links</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+    <div class="avatar">🎮</div>
+    <h1>Welcome to LinkHub</h1>
+    <p class="bio">One link. Everything connected.</p>
+
+    <section id="auth-section">
+        <h2>Create your account</h2>
+        <form id="signup-form">
+            <input id="signup-username" placeholder="Username (3-20 characters)" required minlength="3" maxlength="20" pattern="[a-z0-9_]+">
+            <input id="signup-email" type="email" placeholder="Email" required>
+            <input id="signup-password" type="password" placeholder="Password (at least 8 characters)" required minlength="8">
+            <button type="submit">Sign Up</button>
+        </form>
+
+        <h2>Already have an account?</h2>
+        <form id="login-form">
+            <input id="login-email" type="email" placeholder="Email" required>
+            <input id="login-password" type="password" placeholder="Password" required>
+            <button type="submit">Log In</button>
+        </form>
+        <p id="message" role="status"></p>
+    </section>
+
+    <section id="account-section" hidden>
+        <h2 id="account-name"></h2>
+        <p>You are logged in!</p>
+        <button id="logout-button" type="button">Log Out</button>
+    </section>
+
+<section id="profile-editor" hidden>
+    <h2>Edit Your Profile</h2>
+
+    <form id="profile-form">
+        <input id="display-name" placeholder="Display Name" maxlength="40">
+
+        <input id="profile-username" placeholder="Username" required>
+
+        <textarea id="profile-bio" placeholder="Write your bio..." maxlength="160"></textarea>
+
+        <input id="avatar-url" type="url" placeholder="Profile Picture URL">
+
+        <button type="submit">Save Profile</button>
+    </form>
+
+    <p id="profile-message"></p>
+</section>
+<section id="links-section" hidden>
+    <h2>My Links</h2>
+
+    <form id="link-form">
+        <input id="link-title" placeholder="Link title (e.g. TikTok)" required>
+
+        <input id="link-url" type="url" placeholder="https://example.com" required>
+
+        <button type="submit">Add Link</button>
+    </form>
+
+    <div id="links-list"></div>
+    <p id="links-message"></p>
+</section>
+<section id="links-section" hidden>
+    <h2>My Links</h2>
+
+    <form id="link-form">
+        <input id="link-title" placeholder="Link title (e.g. TikTok)" required>
+
+        <input id="link-url" type="url" placeholder="https://example.com" required>
+
+        <button type="submit">Add Link</button>
+    </form>
+
+<input id="link-image" type="url" placeholder="Image URL (optional)">    
+
+<div id="links-list"></div>
+    <p id="links-message"></p>
+</section>
+    <footer>Powered by LinkHub</footer>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="auth.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
